@@ -12,4 +12,4 @@ Write-ups of my cybersecurity and cloud coursework, labs and research. Everythin
 
 More write-ups are on the way: Linux hardening scripts and Linux system programming in C.
 
-🌐 [wolfys.me](https://wolfys.me) · 🐺 [github.com/BlackWolfys](https://github.com/BlackWolfys)
+🌐 [blackwolfys.github.io](https://blackwolfys.github.io) · 🐺 [github.com/BlackWolfys](https://github.com/BlackWolfys)
