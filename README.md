@@ -5,6 +5,7 @@ Write-ups of my cybersecurity coursework, labs and research. Everything here is 
 | Report | Area | Status |
 |---|---|---|
 | [APT28 (Fancy Bear): threat intelligence report](apt28-threat-intel/) | Threat intelligence · MITRE ATT&CK | ✅ |
+| [Da Vivian Code: penetration test walkthrough](pentest-da-vivian-code/) | Offensive security · WordPress, SSH, Metasploit | ✅ |
 
 More write-ups are on the way: digital forensics, network and memory analysis, and Linux hardening.
 
