@@ -145,7 +145,7 @@ Figure 2 shows the techniques MITRE attributes to APT28, grouped by ATT&CK tacti
 
 ## 9. Reflection
 
-I chose APT28 because it is a large group with a direct impact on countries I care about. I did not know that it had tried to compromise the Romanian Ministry of Foreign Affairs. At the beginning it was difficult, because some sources said different things, so I relied mainly on official advisories and vendor reports.
+I chose APT28 because it is a large, well-documented group with a direct impact on Europe. I did not know that it had tried to compromise a European foreign ministry by impersonating NATO. At the beginning it was difficult, because some sources said different things, so I relied mainly on official advisories and vendor reports.
 
 This topic changed how I see attackers. I thought that hackers going physically close to a target only happened in films. Reading about the GRU "close access" team and the Nearest Neighbor campaign showed me that it is real.
 

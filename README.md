@@ -6,8 +6,10 @@ Write-ups of my cybersecurity and cloud coursework, labs and research. Everythin
 |---|---|---|
 | [APT28 (Fancy Bear): threat intelligence report](apt28-threat-intel/) | Threat intelligence · MITRE ATT&CK | ✅ |
 | [Da Vivian Code: penetration test walkthrough](pentest-da-vivian-code/) | Offensive security · WordPress, SSH, Metasploit | ✅ |
+| [Network and memory forensics: DNV Cyber challenges](dnv-network-memory-analysis/) | Blue team · Wireshark, Volatility 3 | ✅ |
+| [CrowdStrike 2026 Global Threat Report: review](crowdstrike-2026-threat-report-review/) | Threat landscape | ✅ |
 | [WordPress hosting: cloud cost model](cloud-cost-model/) | Cloud · AWS, Google Cloud, Cloudflare | ✅ |
 
-More write-ups are on the way: digital forensics, network and memory analysis, and Linux hardening.
+More write-ups are on the way: Linux hardening scripts and Linux system programming in C.
 
 🌐 [wolfys.me](https://wolfys.me) · 🐺 [github.com/RalWolfy](https://github.com/RalWolfy)
